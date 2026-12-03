@@ -9,7 +9,7 @@
 </div>
 
 <div align="center">
-  
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![License](https://img.shields.io/github/license/matstech/linden)
 ![Version](https://img.shields.io/github/v/release/matstech/linden)
